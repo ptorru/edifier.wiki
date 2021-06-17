@@ -2,7 +2,11 @@ Welcome to the edifier wiki!
 
 Some notes here:
 
-https://r0tty.org/blog/yet-another-rust-sexpr-crate/
-https://github.com/rotty/lexpr-rs
-https://www.rapidwright.io/docs/Tutorials.html
+* [Another rust sexpr crate]( https://r0tty.org/blog/yet-another-rust-sexpr-crate/)
+
+* [S Expressions by rotty](https://github.com/rotty/lexpr-rs)
+
+* [RapidWright](https://www.rapidwright.io/docs/Tutorials.html)
+
+* [S Expressions by ZV](https://github.com/zv/sexpr)
 
